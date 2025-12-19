@@ -44,7 +44,6 @@ namespace P1_T4_DAOOracle
                 Utils.CrearParametre(consulta, p.Desc, "DESCR", System.Data.DbType.String);
                 Utils.CrearParametre(consulta, p.Stock, "STOCK", System.Data.DbType.Int32);
                 
-                // CAMBIO BLOB: DbType.String a DbType.Binary (asumiendo que p.Foto es ahora byte[])
                 Utils.CrearParametre(consulta, p.Foto, "FOTO", System.Data.DbType.Binary);
 
                 consulta.ExecuteNonQuery();
@@ -82,7 +81,6 @@ namespace P1_T4_DAOOracle
 
                 Utils.CrearParametre(consulta, pNou.Desc, "DESCR", System.Data.DbType.String);
                 
-                // CAMBIO BLOB: DbType.String a DbType.Binary
                 Utils.CrearParametre(consulta, pNou.Foto, "FOTO", System.Data.DbType.Binary);
                 
                 Utils.CrearParametre(consulta, pNou.Nom, "NOM", System.Data.DbType.String);
@@ -92,12 +90,10 @@ namespace P1_T4_DAOOracle
                 consulta.ExecuteNonQuery();
             }
             
-            // Lógica de sincronización de composición
             EliminarTotaComposicio(codi); 
             
             foreach (var kvp in pNou.Composicio)
             {
-                // Asumo que tienes un método que acepta Item, Producte.Codi, Quantitat
                 AfegirItemComp(kvp.Key, codi, kvp.Value); 
             }
         }
@@ -127,13 +123,10 @@ namespace P1_T4_DAOOracle
             var connexio = _context.Database.GetDbConnection();
             var transaccio = _context.Database.CurrentTransaction;
 
-            // 1. Eliminar donde este producto sea PARTE de otros (hijo)
-            // 2. Eliminar la composición propia de este producto (padre)
-            // 3. Eliminar de la tabla Producte
-            // 4. Eliminar de la tabla Item
+
             string[] sqls = {
-        "DELETE FROM Prod_Item WHERE pi_it_codi = :CODI", // Donde es componente
-        "DELETE FROM Prod_Item WHERE pi_pr_codi = :CODI", // Su propia receta
+        "DELETE FROM Prod_Item WHERE pi_it_codi = :CODI",
+        "DELETE FROM Prod_Item WHERE pi_pr_codi = :CODI", 
         "DELETE FROM Producte WHERE pr_codi = :CODI",
         "DELETE FROM Item WHERE it_codi = :CODI"
     };
@@ -158,9 +151,9 @@ namespace P1_T4_DAOOracle
             using (var consulta = connexio.CreateCommand())
             {
                 consulta.CommandText = @"SELECT i.it_codi, i.it_nom, i.it_desc, i.it_stock, i.it_foto 
-                                             FROM Producte p
-                                             INNER JOIN Item i ON p.pr_codi = i.it_codi
-                                             WHERE p.pr_codi = :CODI";
+                                 FROM Producte p
+                                 INNER JOIN Item i ON p.pr_codi = i.it_codi
+                                 WHERE p.pr_codi = :CODI";
                 consulta.Transaction = _context.Database.CurrentTransaction?.GetDbTransaction();
 
                 Utils.CrearParametre(consulta, codi, "CODI", System.Data.DbType.String);
@@ -170,13 +163,21 @@ namespace P1_T4_DAOOracle
                     if (reader.Read())
                     {
                         string nom = reader.GetString(reader.GetOrdinal("it_nom"));
-                        string desc = reader.GetString(reader.GetOrdinal("it_desc"));
-                        Int32 stock = reader.GetInt32(reader.GetOrdinal("it_stock"));
-                        
-                        // CAMBIO BLOB: Leer el BLOB como byte[]
-                        byte[] fotoBytes = reader.IsDBNull(reader.GetOrdinal("it_foto")) ? null : (byte[])reader.GetValue(reader.GetOrdinal("it_foto"));
 
-                        Producte p = new Producte(codi, desc, fotoBytes, nom, stock);
+                        string desc = reader.IsDBNull(reader.GetOrdinal("it_desc"))
+                            ? ""
+                            : reader.GetString(reader.GetOrdinal("it_desc"));
+
+                        double stock = reader.GetDouble(reader.GetOrdinal("it_stock"));
+
+                        byte[] foto = null;
+                        int fotoOrdinal = reader.GetOrdinal("it_foto");
+                        if (!reader.IsDBNull(fotoOrdinal))
+                        {
+                            foto = (byte[])reader.GetValue(fotoOrdinal);
+                        }
+
+                        Producte p = new Producte(codi, desc, foto, nom, stock);
                         p.Composicio = ObtenirComposicio(codi);
                         return p;
                     }
@@ -197,8 +198,8 @@ namespace P1_T4_DAOOracle
             using (var consulta = connexio.CreateCommand())
             {
                 consulta.CommandText = @"SELECT i.it_codi, i.it_nom, i.it_desc, i.it_stock, i.it_foto 
-                                             FROM Producte p
-                                             INNER JOIN Item i ON p.pr_codi = i.it_codi";
+                                 FROM Producte p
+                                 INNER JOIN Item i ON p.pr_codi = i.it_codi";
                 consulta.Transaction = _context.Database.CurrentTransaction?.GetDbTransaction();
 
                 using (var reader = consulta.ExecuteReader())
@@ -207,13 +208,22 @@ namespace P1_T4_DAOOracle
                     {
                         string codi = reader.GetString(reader.GetOrdinal("it_codi"));
                         string nom = reader.GetString(reader.GetOrdinal("it_nom"));
-                        string desc = reader.GetString(reader.GetOrdinal("it_desc"));
-                        Int32 stock = reader.GetInt32(reader.GetOrdinal("it_stock"));
-                        
-                        // CAMBIO BLOB: Leer el BLOB como byte[]
-                        byte[] fotoBytes = reader.IsDBNull(reader.GetOrdinal("it_foto")) ? null : (byte[])reader.GetValue(reader.GetOrdinal("it_foto"));
 
-                        Producte p = new Producte(codi, desc, fotoBytes, nom, stock);
+                        // ← CAMBIO AQUÍ: Verificar NULL antes de leer
+                        string desc = reader.IsDBNull(reader.GetOrdinal("it_desc"))
+                            ? ""
+                            : reader.GetString(reader.GetOrdinal("it_desc"));
+
+                        double stock = reader.GetDouble(reader.GetOrdinal("it_stock"));
+
+                        byte[] foto = null;
+                        int fotoOrdinal = reader.GetOrdinal("it_foto");
+                        if (!reader.IsDBNull(fotoOrdinal))
+                        {
+                            foto = (byte[])reader.GetValue(fotoOrdinal);
+                        }
+
+                        Producte p = new Producte(codi, desc, foto, nom, stock);
                         p.Composicio = ObtenirComposicio(codi);
 
                         resultat.Add(p);
@@ -223,7 +233,6 @@ namespace P1_T4_DAOOracle
 
             return resultat;
         }
-
         public void AfegirItemComp(Item item, string codiProducte, int quantitat)
         {
             var connexio = _context.Database.GetDbConnection();

@@ -1,9 +1,4 @@
 is_global = true
-build_property.RecognizeFramework_DefineConstants = TRACE,DEBUG,NET,NET8_0,NETCOREAPP,WINDOWS,WINDOWS7_0,NET5_0_OR_GREATER,NET6_0_OR_GREATER,NET7_0_OR_GREATER,NET8_0_OR_GREATER,NETCOREAPP3_0_OR_GREATER,NETCOREAPP3_1_OR_GREATER,WINDOWS7_0_OR_GREATER
-build_property.RecognizeFramework_Version = 
-build_property.UseWPF = true
-build_property.UseWinUI = 
-build_property.UseMaui = 
 build_property.TargetFramework = net8.0-windows
 build_property.TargetPlatformMinVersion = 7.0
 build_property.UsingMicrosoftNETSdkWeb = 

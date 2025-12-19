@@ -2,12 +2,6 @@
   "version": 3,
   "targets": {
     "net8.0-windows7.0": {
-      "DependencyPropertyGenerator/1.5.0": {
-        "type": "package",
-        "build": {
-          "build/DependencyPropertyGenerator.props": {}
-        }
-      },
       "Microsoft.EntityFrameworkCore/9.0.10": {
         "type": "package",
         "dependencies": {
@@ -489,23 +483,6 @@
     }
   },
   "libraries": {
-    "DependencyPropertyGenerator/1.5.0": {
-      "sha512": "y9XF3i+U6nnzuVvmwBw7zW+1ztOXT8lMu084Ir4nNeLGVd1308qR2nCR6Yl06FXfjYMKU3+bknZ/otqkz6VEUQ==",
-      "type": "package",
-      "path": "dependencypropertygenerator/1.5.0",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "README.md",
-        "analyzers/dotnet/roslyn4.3.1/cs/DependencyPropertyGenerator.Attributes.dll",
-        "analyzers/dotnet/roslyn4.3.1/cs/DependencyPropertyGenerator.dll",
-        "analyzers/dotnet/roslyn4.3.1/cs/H.Generators.Extensions.dll",
-        "build/DependencyPropertyGenerator.props",
-        "dependencypropertygenerator.1.5.0.nupkg.sha512",
-        "dependencypropertygenerator.nuspec",
-        "nuget_icon.png"
-      ]
-    },
     "Microsoft.EntityFrameworkCore/9.0.10": {
       "sha512": "WjjxVyOTVs85V7SUe+lZjtGOEeVzF4RO8amrqL4adgbyThNq7vGCFzPw8buZj44gHeQYD5V/uZ/6XuqG9Jq+kA==",
       "type": "package",
@@ -1235,7 +1212,6 @@
   },
   "projectFileDependencyGroups": {
     "net8.0-windows7.0": [
-      "DependencyPropertyGenerator >= 1.5.0",
       "P1-T4-DAOOracle >= 1.0.0",
       "P1-T4-IDAO >= 1.0.0",
       "P1-T4-Model >= 1.0.0"
@@ -1300,14 +1276,6 @@
     "frameworks": {
       "net8.0-windows7.0": {
         "targetAlias": "net8.0-windows",
-        "dependencies": {
-          "DependencyPropertyGenerator": {
-            "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
-            "suppressParent": "All",
-            "target": "Package",
-            "version": "[1.5.0, )"
-          }
-        },
         "imports": [
           "net461",
           "net462",

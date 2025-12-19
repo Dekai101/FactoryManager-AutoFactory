@@ -15,6 +15,5 @@
   </ItemGroup>
   <ImportGroup Condition=" '$(ExcludeRestorePackageImports)' != 'true' ">
     <Import Project="$(NuGetPackageRoot)microsoft.entityframeworkcore\9.0.10\buildTransitive\net8.0\Microsoft.EntityFrameworkCore.props" Condition="Exists('$(NuGetPackageRoot)microsoft.entityframeworkcore\9.0.10\buildTransitive\net8.0\Microsoft.EntityFrameworkCore.props')" />
-    <Import Project="$(NuGetPackageRoot)dependencypropertygenerator\1.5.0\build\DependencyPropertyGenerator.props" Condition="Exists('$(NuGetPackageRoot)dependencypropertygenerator\1.5.0\build\DependencyPropertyGenerator.props')" />
   </ImportGroup>
 </Project>

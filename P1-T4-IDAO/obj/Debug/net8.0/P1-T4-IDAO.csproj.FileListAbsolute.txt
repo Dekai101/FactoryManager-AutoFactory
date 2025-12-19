@@ -13,3 +13,4 @@ C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-IDAO\obj\Debug\net8.0\P1
 C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-IDAO\obj\Debug\net8.0\refint\P1-T4-IDAO.dll
 C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-IDAO\obj\Debug\net8.0\P1-T4-IDAO.pdb
 C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-IDAO\obj\Debug\net8.0\ref\P1-T4-IDAO.dll
+C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-IDAO\obj\Debug\net8.0\P1-T4-IDAO.sourcelink.json

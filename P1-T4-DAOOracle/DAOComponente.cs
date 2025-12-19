@@ -80,14 +80,20 @@ namespace P1_T4_DAOOracle
         private Componente CrearComponentFromReader(DbDataReader reader, DbConnection connexio)
         {
             string codi = reader.GetString(reader.GetOrdinal("it_codi"));
-            string desc = reader.IsDBNull(reader.GetOrdinal("it_desc")) ? "" : reader.GetString(reader.GetOrdinal("it_desc"));
-            byte[] fotoBytes = reader.IsDBNull(reader.GetOrdinal("it_foto")) ? null : (byte[])reader.GetValue(reader.GetOrdinal("it_foto"));
+
+            string desc = reader.IsDBNull(reader.GetOrdinal("it_desc"))
+                ? ""
+                : reader.GetString(reader.GetOrdinal("it_desc"));
+
+            byte[] fotoBytes = reader.IsDBNull(reader.GetOrdinal("it_foto"))
+                ? null
+                : (byte[])reader.GetValue(reader.GetOrdinal("it_foto"));
+
             string nom = reader.GetString(reader.GetOrdinal("it_nom"));
             double stock = reader.GetDouble(reader.GetOrdinal("it_stock"));
             string codiFabricant = reader.GetString(reader.GetOrdinal("cm_codi_fabricant"));
             decimal preuMig = reader.GetDecimal(reader.GetOrdinal("cm_preu_mig"));
 
-            // TRADUCCIÓN BD -> ENUM
             string umCodiBD = reader.GetString(reader.GetOrdinal("cm_um_codi"));
             UnitatMesura um = umCodiBD switch
             {
@@ -100,12 +106,11 @@ namespace P1_T4_DAOOracle
             Componente component = new Componente(codi, desc, fotoBytes, nom, stock, codiFabricant, um);
             component.PreuMig = preuMig;
 
-            // Cargar proveedores del componente
             Dictionary<Proveidor, decimal> proveidors = new Dictionary<Proveidor, decimal>();
             using (var consultaProv = connexio.CreateCommand())
             {
                 consultaProv.CommandText = @"SELECT pc_pv_codi, pc_preu FROM Prov_Comp WHERE pc_cm_it_codi = :CODI";
-                Utils.CrearParametre(consultaProv, codi, "CODI", DbType.String);
+                Utils.CrearParametre(consultaProv, codi, "CODI", System.Data.DbType.String);
                 consultaProv.Transaction = _context.Database.CurrentTransaction?.GetDbTransaction();
 
                 using (var reader2 = consultaProv.ExecuteReader())
@@ -114,11 +119,14 @@ namespace P1_T4_DAOOracle
                     {
                         string codiProv = reader2.GetString(reader2.GetOrdinal("pc_pv_codi"));
                         decimal preu = reader2.GetDecimal(reader2.GetOrdinal("pc_preu"));
+
                         Proveidor prov = _totsElsProveidors.FirstOrDefault(p => p.Codi == codiProv);
-                        if (prov != null) proveidors[prov] = preu;
+                        if (prov != null)
+                            proveidors[prov] = preu;
                     }
                 }
             }
+
             component.Proveidors = proveidors;
             return component;
         }
@@ -259,32 +267,6 @@ namespace P1_T4_DAOOracle
                 Utils.CrearParametre(cmd, proveidor.Codi, "PCODI", DbType.String);
                 Utils.CrearParametre(cmd, codiComponent, "CCODI", DbType.String);
                 Utils.CrearParametre(cmd, preu, "PREU", DbType.Decimal);
-                cmd.ExecuteNonQuery();
-            }
-            ActualitzarPreuMig(codiComponent);
-        }
-
-        public void ActualitzarPreuMig(string codi)
-        {
-            var connexio = _context.Database.GetDbConnection();
-            var transaccio = _context.Database.CurrentTransaction;
-            decimal nouPreu = 0;
-
-            using (var cmd = connexio.CreateCommand())
-            {
-                cmd.CommandText = "SELECT AVG(pc_preu) FROM Prov_Comp WHERE pc_cm_it_codi = :CODI";
-                cmd.Transaction = transaccio?.GetDbTransaction();
-                Utils.CrearParametre(cmd, codi, "CODI", DbType.String);
-                var res = cmd.ExecuteScalar();
-                if (res != null && res != DBNull.Value) nouPreu = Convert.ToDecimal(res);
-            }
-
-            using (var cmd = connexio.CreateCommand())
-            {
-                cmd.CommandText = "UPDATE Component SET cm_preu_mig = :PREU WHERE cm_codi = :CODI";
-                cmd.Transaction = transaccio?.GetDbTransaction();
-                Utils.CrearParametre(cmd, nouPreu, "PREU", DbType.Decimal);
-                Utils.CrearParametre(cmd, codi, "CODI", DbType.String);
                 cmd.ExecuteNonQuery();
             }
         }

@@ -8,7 +8,6 @@
     ".NETCoreApp,Version=v8.0": {
       "AppAutofactory/1.0.0": {
         "dependencies": {
-          "DependencyPropertyGenerator": "1.5.0",
           "P1-T4-DAOOracle": "1.0.0",
           "P1-T4-IDAO": "1.0.0",
           "P1-T4-Model": "1.0.0"
@@ -17,7 +16,6 @@
           "AppAutofactory.dll": {}
         }
       },
-      "DependencyPropertyGenerator/1.5.0": {},
       "Microsoft.EntityFrameworkCore/9.0.10": {
         "dependencies": {
           "Microsoft.EntityFrameworkCore.Abstractions": "9.0.10",
@@ -290,13 +288,6 @@
       "type": "project",
       "serviceable": false,
       "sha512": ""
-    },
-    "DependencyPropertyGenerator/1.5.0": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-y9XF3i+U6nnzuVvmwBw7zW+1ztOXT8lMu084Ir4nNeLGVd1308qR2nCR6Yl06FXfjYMKU3+bknZ/otqkz6VEUQ==",
-      "path": "dependencypropertygenerator/1.5.0",
-      "hashPath": "dependencypropertygenerator.1.5.0.nupkg.sha512"
     },
     "Microsoft.EntityFrameworkCore/9.0.10": {
       "type": "package",

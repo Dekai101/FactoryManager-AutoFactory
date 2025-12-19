@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TestPackages")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+28b5e8be233197debdb6d239714821d090772f53")]
 [assembly: System.Reflection.AssemblyProductAttribute("TestPackages")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TestPackages")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

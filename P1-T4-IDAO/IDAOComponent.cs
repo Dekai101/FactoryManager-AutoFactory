@@ -62,7 +62,6 @@ namespace P1_T4_IDAO
         /// Actualitza el preu mig d'un component
         /// </summary>
         /// <param name="codi">Codi del component</param>
-        void ActualitzarPreuMig(String codi);
         void EliminarTotsElsProveidors(String codi);
     }
 }
