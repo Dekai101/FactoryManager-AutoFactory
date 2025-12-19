@@ -1,0 +1,11 @@
+C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-Model\bin\Debug\net8.0\P1-T4-Model.deps.json
+C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-Model\bin\Debug\net8.0\P1-T4-Model.dll
+C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-Model\bin\Debug\net8.0\P1-T4-Model.pdb
+C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-Model\obj\Debug\net8.0\P1-T4-Model.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-Model\obj\Debug\net8.0\P1-T4-Model.AssemblyInfoInputs.cache
+C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-Model\obj\Debug\net8.0\P1-T4-Model.AssemblyInfo.cs
+C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-Model\obj\Debug\net8.0\P1-T4-Model.csproj.CoreCompileInputs.cache
+C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-Model\obj\Debug\net8.0\P1-T4-Model.dll
+C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-Model\obj\Debug\net8.0\refint\P1-T4-Model.dll
+C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-Model\obj\Debug\net8.0\P1-T4-Model.pdb
+C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-Model\obj\Debug\net8.0\ref\P1-T4-Model.dll

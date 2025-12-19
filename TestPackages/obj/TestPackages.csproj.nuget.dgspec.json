@@ -1,0 +1,309 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\catal\\Desktop\\AutoFactory\\AppAutofactory\\TestPackages\\TestPackages.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\catal\\Desktop\\AutoFactory\\AppAutofactory\\P1-T4-DAOOracle\\P1-T4-DAOOracle.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\catal\\Desktop\\AutoFactory\\AppAutofactory\\P1-T4-DAOOracle\\P1-T4-DAOOracle.csproj",
+        "projectName": "P1-T4-DAOOracle",
+        "projectPath": "C:\\Users\\catal\\Desktop\\AutoFactory\\AppAutofactory\\P1-T4-DAOOracle\\P1-T4-DAOOracle.csproj",
+        "packagesPath": "C:\\Users\\catal\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\catal\\Desktop\\AutoFactory\\AppAutofactory\\P1-T4-DAOOracle\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\catal\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\catal\\Desktop\\AutoFactory\\AppAutofactory\\P1-T4-IDAO\\P1-T4-IDAO.csproj": {
+                "projectPath": "C:\\Users\\catal\\Desktop\\AutoFactory\\AppAutofactory\\P1-T4-IDAO\\P1-T4-IDAO.csproj"
+              },
+              "C:\\Users\\catal\\Desktop\\AutoFactory\\AppAutofactory\\P1-T4-Model\\P1-T4-Model.csproj": {
+                "projectPath": "C:\\Users\\catal\\Desktop\\AutoFactory\\AppAutofactory\\P1-T4-Model\\P1-T4-Model.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.10, )"
+            },
+            "Oracle.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.23.26000, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\catal\\Desktop\\AutoFactory\\AppAutofactory\\P1-T4-IDAO\\P1-T4-IDAO.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\catal\\Desktop\\AutoFactory\\AppAutofactory\\P1-T4-IDAO\\P1-T4-IDAO.csproj",
+        "projectName": "P1-T4-IDAO",
+        "projectPath": "C:\\Users\\catal\\Desktop\\AutoFactory\\AppAutofactory\\P1-T4-IDAO\\P1-T4-IDAO.csproj",
+        "packagesPath": "C:\\Users\\catal\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\catal\\Desktop\\AutoFactory\\AppAutofactory\\P1-T4-IDAO\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\catal\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\catal\\Desktop\\AutoFactory\\AppAutofactory\\P1-T4-Model\\P1-T4-Model.csproj": {
+                "projectPath": "C:\\Users\\catal\\Desktop\\AutoFactory\\AppAutofactory\\P1-T4-Model\\P1-T4-Model.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\catal\\Desktop\\AutoFactory\\AppAutofactory\\P1-T4-Model\\P1-T4-Model.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\catal\\Desktop\\AutoFactory\\AppAutofactory\\P1-T4-Model\\P1-T4-Model.csproj",
+        "projectName": "P1-T4-Model",
+        "projectPath": "C:\\Users\\catal\\Desktop\\AutoFactory\\AppAutofactory\\P1-T4-Model\\P1-T4-Model.csproj",
+        "packagesPath": "C:\\Users\\catal\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\catal\\Desktop\\AutoFactory\\AppAutofactory\\P1-T4-Model\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\catal\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\catal\\Desktop\\AutoFactory\\AppAutofactory\\TestPackages\\TestPackages.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\catal\\Desktop\\AutoFactory\\AppAutofactory\\TestPackages\\TestPackages.csproj",
+        "projectName": "TestPackages",
+        "projectPath": "C:\\Users\\catal\\Desktop\\AutoFactory\\AppAutofactory\\TestPackages\\TestPackages.csproj",
+        "packagesPath": "C:\\Users\\catal\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\catal\\Desktop\\AutoFactory\\AppAutofactory\\TestPackages\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\catal\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\catal\\Desktop\\AutoFactory\\AppAutofactory\\P1-T4-DAOOracle\\P1-T4-DAOOracle.csproj": {
+                "projectPath": "C:\\Users\\catal\\Desktop\\AutoFactory\\AppAutofactory\\P1-T4-DAOOracle\\P1-T4-DAOOracle.csproj"
+              },
+              "C:\\Users\\catal\\Desktop\\AutoFactory\\AppAutofactory\\P1-T4-IDAO\\P1-T4-IDAO.csproj": {
+                "projectPath": "C:\\Users\\catal\\Desktop\\AutoFactory\\AppAutofactory\\P1-T4-IDAO\\P1-T4-IDAO.csproj"
+              },
+              "C:\\Users\\catal\\Desktop\\AutoFactory\\AppAutofactory\\P1-T4-Model\\P1-T4-Model.csproj": {
+                "projectPath": "C:\\Users\\catal\\Desktop\\AutoFactory\\AppAutofactory\\P1-T4-Model\\P1-T4-Model.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "MSTest": {
+              "target": "Package",
+              "version": "[3.6.4, )"
+            },
+            "Microsoft.NET.Test.Sdk": {
+              "target": "Package",
+              "version": "[17.12.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

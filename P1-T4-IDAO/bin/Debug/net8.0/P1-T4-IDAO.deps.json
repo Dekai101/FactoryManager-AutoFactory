@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "P1-T4-IDAO/1.0.0": {
+        "dependencies": {
+          "P1-T4-Model": "1.0.0"
+        },
+        "runtime": {
+          "P1-T4-IDAO.dll": {}
+        }
+      },
+      "P1-T4-Model/1.0.0": {
+        "runtime": {
+          "P1-T4-Model.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "P1-T4-IDAO/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "P1-T4-Model/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

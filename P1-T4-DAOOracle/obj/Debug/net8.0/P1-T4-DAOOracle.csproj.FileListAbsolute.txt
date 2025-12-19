@@ -1,0 +1,17 @@
+C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-DAOOracle\bin\Debug\net8.0\P1-T4-DAOOracle.deps.json
+C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-DAOOracle\bin\Debug\net8.0\P1-T4-DAOOracle.dll
+C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-DAOOracle\bin\Debug\net8.0\P1-T4-DAOOracle.pdb
+C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-DAOOracle\bin\Debug\net8.0\P1-T4-IDAO.dll
+C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-DAOOracle\bin\Debug\net8.0\P1-T4-Model.dll
+C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-DAOOracle\bin\Debug\net8.0\P1-T4-IDAO.pdb
+C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-DAOOracle\bin\Debug\net8.0\P1-T4-Model.pdb
+C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-DAOOracle\obj\Debug\net8.0\P1-T4-DAOOracle.csproj.AssemblyReference.cache
+C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-DAOOracle\obj\Debug\net8.0\P1-T4-DAOOracle.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-DAOOracle\obj\Debug\net8.0\P1-T4-DAOOracle.AssemblyInfoInputs.cache
+C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-DAOOracle\obj\Debug\net8.0\P1-T4-DAOOracle.AssemblyInfo.cs
+C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-DAOOracle\obj\Debug\net8.0\P1-T4-DAOOracle.csproj.CoreCompileInputs.cache
+C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-DAOOracle\obj\Debug\net8.0\P1-T4-DA.80A7A994.Up2Date
+C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-DAOOracle\obj\Debug\net8.0\P1-T4-DAOOracle.dll
+C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-DAOOracle\obj\Debug\net8.0\refint\P1-T4-DAOOracle.dll
+C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-DAOOracle\obj\Debug\net8.0\P1-T4-DAOOracle.pdb
+C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-DAOOracle\obj\Debug\net8.0\ref\P1-T4-DAOOracle.dll

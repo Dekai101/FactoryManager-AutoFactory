@@ -1,0 +1,178 @@
+﻿<UserControl x:Class="AppAutofactory.View.VeureItems"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             mc:Ignorable="d" 
+             d:DesignHeight="450" d:DesignWidth="800">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="5*"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="2*"/>
+            <ColumnDefinition Width="2*"/>
+            <ColumnDefinition Width="2*"/>
+            <ColumnDefinition Width="2*"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <DataGrid Grid.Row="1" x:Name="lsvItems"
+                  Grid.Column="0"
+                  Grid.ColumnSpan="5"
+                  Margin="5"
+                  BorderBrush="{StaticResource CP1}"
+                  BorderThickness="2"
+                  AutoGenerateColumns="False"
+                  CanUserSortColumns="True"
+                  CanUserAddRows="False"
+                  IsReadOnly="True"
+                  ItemsSource="{Binding Items}"
+                  SelectedItem="{Binding SelectedItem}">
+
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Codi"
+                                    Binding="{Binding Codi}"
+                                    Width="80"/>
+
+                <DataGridTextColumn Header="Nom"
+                                    Binding="{Binding Nom}"
+                                    Width="250"/>
+
+                <DataGridTextColumn Header="Descripció"
+                                    Binding="{Binding Desc}"
+                                    Width="*"/>
+
+                <DataGridTextColumn Header="Stock"
+                                    Binding="{Binding Stock}"
+                                    Width="80"/>
+            </DataGrid.Columns>
+
+            <DataGrid.RowStyle>
+                <Style TargetType="DataGridRow">
+                    <Setter Property="Foreground" Value="{StaticResource CText}"/>
+                    <Style.Triggers>
+                        <Trigger Property="IsSelected" Value="True">
+                            <Setter Property="Background" Value="{StaticResource CP2}"/>
+                            <Setter Property="Foreground" Value="White"/>
+                        </Trigger>
+                    </Style.Triggers>
+                </Style>
+            </DataGrid.RowStyle>
+
+            <DataGrid.ColumnHeaderStyle>
+                <Style TargetType="DataGridColumnHeader">
+                    <Setter Property="FontFamily" Value="Cascadia Mono"/>
+                    <Setter Property="FontWeight" Value="Bold"/>
+                    <Setter Property="Background" Value="{StaticResource CFonsFosc}"/>
+                    <Setter Property="Foreground" Value="{StaticResource CText}"/>
+                    <Setter Property="BorderBrush" Value="{StaticResource CP1}"/>
+                    <Setter Property="BorderThickness" Value="0,0,0,1"/>
+                </Style>
+            </DataGrid.ColumnHeaderStyle>
+        </DataGrid>
+
+        <StackPanel Grid.Row="0"
+                    Grid.Column="0"
+                    Grid.ColumnSpan="2"
+                    Orientation="Horizontal"
+                    HorizontalAlignment="Center">
+            <TextBlock Text="Filtrar&#10;per nom:"
+                       VerticalAlignment="Center"
+                       Style="{StaticResource TextNormal}"/>
+            <TextBox Width="200"
+                     x:Name="txtFiltreNom"
+                     Height="25"
+                     Margin="5"
+                     Text="{Binding FilterNom, UpdateSourceTrigger=PropertyChanged}"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="0"
+                    Grid.Column="2"
+                    Orientation="Horizontal"
+                    Grid.ColumnSpan="2"
+                    HorizontalAlignment="Center">
+            <TextBlock Text="Filtrar&#10;per codi:"
+                       VerticalAlignment="Center"
+                       Style="{StaticResource TextNormal}"/>
+            <TextBox Width="200"
+                     x:Name="txbFilterCodi"
+                     Height="25"
+                     Margin="5"
+                     Text="{Binding FilterCodi, UpdateSourceTrigger=PropertyChanged}"/>
+        </StackPanel>
+
+        <Button Grid.Row="2" x:Name="btnAfegir"
+                Grid.Column="0"
+                Content="Afegir"
+                Width="120"
+                Height="35"
+                HorizontalAlignment="Center"
+                Background="{StaticResource CP2}"
+                Foreground="White"
+                FontWeight="Bold"
+                BorderBrush="{StaticResource CP1}"
+                BorderThickness="2"
+                Cursor="Hand"
+                Padding="5"/>
+
+        <Button Grid.Row="2" x:Name="btnEditar"
+                Grid.Column="1"
+                Content="Editar"
+                Width="120"
+                Height="35"
+                HorizontalAlignment="Center"
+                Background="{StaticResource CP2}"
+                Foreground="White"
+                FontWeight="Bold"
+                BorderBrush="{StaticResource CP1}"
+                BorderThickness="2"
+                Cursor="Hand"
+                Padding="5"/>
+
+        <Button Grid.Row="2" x:Name="btnArbreComposicio"
+                Grid.Column="2"
+                Content="Arbre Composicio"
+                Width="120"
+                Height="35"
+                HorizontalAlignment="Center"
+                Background="{StaticResource CP2}"
+                Foreground="White"
+                FontWeight="Bold"
+                BorderBrush="{StaticResource CP1}"
+                BorderThickness="2"
+                Cursor="Hand"
+                Padding="5"/>
+
+        <Button Grid.Row="2" x:Name="btnBorrar"
+                Grid.Column="3"
+                Content="Borrar"
+                Width="120"
+                Height="35"
+                HorizontalAlignment="Center"
+                Background= "Red"
+                Foreground="White"
+                FontWeight="Bold"
+                BorderBrush="{StaticResource CP1}"
+                BorderThickness="2"
+                Cursor="Hand"
+                Padding="5" Click="btnBorrar_Click"/>
+
+        <Button Grid.Row="2" x:Name="btnInforme"
+                Grid.Column="4"
+                Content="Informe"
+                Width="70"
+                Height="35"
+                HorizontalAlignment="Center"
+                Background="{StaticResource CP2}"
+                Foreground="White"
+                FontWeight="Bold"
+                BorderBrush="{StaticResource CP1}"
+                BorderThickness="2"
+                Cursor="Hand"
+                Padding="5" Click="btnInforme_Click"/>
+    </Grid>
+</UserControl>

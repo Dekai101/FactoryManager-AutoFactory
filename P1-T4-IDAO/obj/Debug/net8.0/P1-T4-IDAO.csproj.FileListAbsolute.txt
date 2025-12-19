@@ -1,0 +1,15 @@
+C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-IDAO\bin\Debug\net8.0\P1-T4-IDAO.deps.json
+C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-IDAO\bin\Debug\net8.0\P1-T4-IDAO.dll
+C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-IDAO\bin\Debug\net8.0\P1-T4-IDAO.pdb
+C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-IDAO\bin\Debug\net8.0\P1-T4-Model.dll
+C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-IDAO\bin\Debug\net8.0\P1-T4-Model.pdb
+C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-IDAO\obj\Debug\net8.0\P1-T4-IDAO.csproj.AssemblyReference.cache
+C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-IDAO\obj\Debug\net8.0\P1-T4-IDAO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-IDAO\obj\Debug\net8.0\P1-T4-IDAO.AssemblyInfoInputs.cache
+C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-IDAO\obj\Debug\net8.0\P1-T4-IDAO.AssemblyInfo.cs
+C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-IDAO\obj\Debug\net8.0\P1-T4-IDAO.csproj.CoreCompileInputs.cache
+C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-IDAO\obj\Debug\net8.0\P1-T4-IDAO.csproj.Up2Date
+C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-IDAO\obj\Debug\net8.0\P1-T4-IDAO.dll
+C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-IDAO\obj\Debug\net8.0\refint\P1-T4-IDAO.dll
+C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-IDAO\obj\Debug\net8.0\P1-T4-IDAO.pdb
+C:\Users\catal\Desktop\AutoFactory\AppAutofactory\P1-T4-IDAO\obj\Debug\net8.0\ref\P1-T4-IDAO.dll

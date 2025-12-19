@@ -1,0 +1,52 @@
+﻿<Application x:Class="AppAutofactory.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:AppAutofactory"
+             StartupUri="LoginWindow.xaml">
+    <Application.Resources>
+        <!--Colors -->
+        <Color x:Key="ColorPrincipal">#3C0078</Color>
+        <Color x:Key="ColorSecundari">#FE5000</Color>
+        <Color x:Key="ColorText">#333333</Color>
+        <Color x:Key="ColorFonsFosc">#DFDFDF</Color>
+
+        <!-- Colors usats directament -->
+        <SolidColorBrush x:Key="CP1" Color="{StaticResource ColorPrincipal}"/>
+        <SolidColorBrush x:Key="CP2" Color="{StaticResource ColorSecundari}"/>
+        <SolidColorBrush x:Key="CText" Color="{StaticResource ColorText}"/>
+        <SolidColorBrush x:Key="CFonsFosc" Color="{StaticResource ColorFonsFosc}"/>
+
+        <!-- Estils de text -->
+        <Style x:Key="Titol" TargetType="TextBlock">
+            <Setter Property="FontFamily" Value="Cascadia Mono"/>
+            <Setter Property="FontSize" Value="24"/>
+            <Setter Property="Foreground" Value="{StaticResource CP2}"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+        </Style>
+
+        <Style x:Key="Subtitol" TargetType="TextBlock">
+            <Setter Property="FontFamily" Value="Cascadia Mono"/>
+            <Setter Property="FontSize" Value="20"/>
+            <Setter Property="Foreground" Value="{StaticResource CP2}"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+        </Style>
+
+        <Style x:Key="TextNormal" TargetType="TextBlock">
+            <Setter Property="FontFamily" Value="Cascadia Mono"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Foreground" Value="{StaticResource CText}"/>
+        </Style>
+
+        <Style x:Key="TextFFosc" TargetType="TextBlock">
+            <Setter Property="FontFamily" Value="Cascadia Mono"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Foreground" Value="{StaticResource CFonsFosc}"/>
+        </Style>
+
+        <Style x:Key="TextRessaltat" TargetType="TextBlock">
+            <Setter Property="FontFamily" Value="Cascadia Mono"/>
+            <Setter Property="FontSize" Value="15"/>
+            <Setter Property="Foreground" Value="{StaticResource CP1}"/>
+        </Style>
+    </Application.Resources>
+</Application>

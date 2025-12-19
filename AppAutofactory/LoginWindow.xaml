@@ -1,0 +1,35 @@
+﻿<Window x:Class="AppAutofactory.LoginWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:AppAutofactory"
+        mc:Ignorable="d"
+        Title="LoginWindow" Height="475" Width="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="3*"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="Benvingut al gestor d'Autofactory!" HorizontalAlignment="Center" VerticalAlignment="Center" Style="{StaticResource Titol}" Grid.Row="0"/>
+
+        <Border Grid.Row="1" BorderBrush="{StaticResource CP1}" BorderThickness="2" Background="White" CornerRadius="12" Padding="20" Margin="200,0,200,0">
+            <StackPanel Grid.Row="1" VerticalAlignment="Center" HorizontalAlignment="Center" Width="300">
+                <TextBlock Text="Inici de sessió:" Style="{StaticResource Subtitol}" HorizontalAlignment="Center" Margin="0,0,0,20"/>
+
+                <TextBlock Text="Nom d'usuari:" Style="{StaticResource TextRessaltat}" Margin="0,0,0,5"/>
+                <TextBox x:Name="UsernameTextBox" Margin="0,0,0,10" Height="30" TextChanged="UsernameTextBox_TextChanged"/>
+
+                <TextBlock Text="Contrasenya:" Style="{StaticResource TextRessaltat}" Margin="0,0,0,5"/>
+                <PasswordBox x:Name="PasswordBox" Margin="0,0,0,20" Height="30" PasswordChanged="PasswordBox_PasswordChanged"/>
+
+                <StackPanel Orientation="Horizontal">
+                    <Button x:Name="btnSortir" Content="Sortir" Margin="30,0,40,0" Width="100" Height="35" HorizontalAlignment="Center" Background="{StaticResource CP2}" Foreground="White" FontWeight="Bold" BorderBrush="{StaticResource CP1}" BorderThickness="2" Cursor="Hand" Padding="5" Click="btnSortir_Click"/>
+                    <Button x:Name="btnIniciar" Content="Iniciar Sessió" Margin="1" Width="100" Height="35" HorizontalAlignment="Center" Background="{StaticResource CP2}" Foreground="White" FontWeight="Bold" BorderBrush="{StaticResource CP1}" BorderThickness="2" Cursor="Hand" Padding="5" Click="btnIniciar_Click"/>
+                </StackPanel>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>
